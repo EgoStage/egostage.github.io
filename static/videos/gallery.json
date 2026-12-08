@@ -1,0 +1,37 @@
+[
+ {
+  "id": "teaser_0",
+  "group": "teaser",
+  "prompt": "With the left hand, grab and reposition the bowl containing the granola."
+ },
+ {
+  "id": "teaser_1",
+  "group": "teaser",
+  "prompt": "With the right hand, reach and pick up the brain shaped plastic bowl from the second shelf of the upper cabinet."
+ },
+ {
+  "id": "teaser_2",
+  "group": "teaser",
+  "prompt": "With the left hand, pick up the coffee mug that is on the counter top and put it in the kitchen sink."
+ },
+ {
+  "id": "xedx_0",
+  "group": "egodex",
+  "prompt": "Unstack and unfold cloths on a green tablecloth."
+ },
+ {
+  "id": "xedx_1",
+  "group": "egodex",
+  "prompt": "Thread beads onto a thread while sitting at a table with a green tablecloth."
+ },
+ {
+  "id": "xdwm_0",
+  "group": "dwmrw",
+  "prompt": "Opening a refrigerator door."
+ },
+ {
+  "id": "xdwm_1",
+  "group": "dwmrw",
+  "prompt": "Opening a laptop."
+ }
+]
