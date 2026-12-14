@@ -118,7 +118,6 @@
   <a class="brand" href="#">EgoStage</a>
   <a href="#abstract">Abstract</a>
   <a href="#videos">Videos</a>
-  <a href="#session">Steps</a>
   <a href="#crossdata">Zero-shot</a>
   <a href="#method">Method</a>
   <a href="#bench">EgoStage-Bench</a>
@@ -176,12 +175,6 @@
     <video id="vidPlayer" controls muted loop playsinline preload="metadata"></video>
     <figcaption id="vidCap"></figcaption>
   </div>
-</div></section>
-
-<section id="session"><div class="wrap">
-  <h2>One Kitchen, Many Steps</h2>
-  <p class="muted">The three steps from the teaser, all from one recording in an unseen kitchen. Each step has its own camera path through the same reconstructed scene. Left: ground truth. Right: EgoStage, with its predicted hands drawn on the video (left hand blue, right hand orange).</p>
-  <div class="vgrid" id="gal-teaser"></div>
 </div></section>
 
 <section id="crossdata"><div class="wrap">
@@ -349,7 +342,7 @@
       return d;
     }
     fetch('static/videos/gallery.json').then(function (r) { return r.json(); }).then(function (G) {
-      ['teaser', 'egodex', 'dwmrw'].forEach(function (g) {
+      ['egodex', 'dwmrw'].forEach(function (g) {
         var box = document.getElementById('gal-' + g); if (!box) return;
         G.filter(function (c) { return c.group === g; }).forEach(function (c, k) { box.appendChild(cell(c, k, g === 'teaser')); });
       });
